@@ -1,6 +1,6 @@
 import sqlite3
 import os
-from fastmcp import FastMCP
+from mcp.server.fastmcp import FastMCP
 
 # url path of the database 
 db_url = os.path.join(os.path.dirname(__file__), "expense.db")
@@ -76,3 +76,4 @@ def retreive_all_data():
 
 if __name__ == "__main__":
     init(db_url)
+    mcp.run()

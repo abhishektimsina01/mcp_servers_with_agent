@@ -74,3 +74,25 @@ this is what i have understoond
 17\. The client passes the result back to the host.
 
 18\. **The host provides the tool execution result to the LLM**, which uses it to generate the final response to the user.
+
+
+## How can we make the client for our application:
+##### if i make the client manager by myself which:
+##### reads config file
+##### lauches the server and establishes the transport layer
+##### stores them in the dynamic context manager like AsyncExitStack
+##### creates the client session ans assign the transport (mapping of client and server)
+##### initializes the connection or performs handshaking
+##### makes a proper session which holds the lcinet and server mapped together
+##### tools, prompts and resoiurces calling
+##### calls the tool
+##### remove all the launched servers as child process and closes the client session
+
+##### we use mcp sdk for the above task so that we can do it manually
+##### the host will create the session when the backend starts or the application starts and
+##### stays till the lifespan of the application
+##### the host will cover the llm and client which will ensure that the llm will get the details about servers
+##### proper client gets the proper tool calling operation
+
+##### with the help of the fastmcp Client, we can do almost half of this in 2-3 lnes of code
+##### with the help of the langchain-mcp-adapter we can do create the bridge for the server and langgraph application

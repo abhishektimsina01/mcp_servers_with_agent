@@ -16,3 +16,4 @@ langchain-ollama
 typing-extensions
 python-dotenv
 pydantic
+fastmcp
