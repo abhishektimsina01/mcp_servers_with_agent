@@ -76,4 +76,5 @@ def retreive_all_data():
 
 if __name__ == "__main__":
     init(db_url)
+    add_expense("momo", 10000, "2023-12-26", "eat momo")
     mcp.run()
